@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Compilados
+bin/
+obj/
+
+# Archivos temporales de build
+*.dtbcache.v2
+*.bin
+*.slnx
+
+# Logs
+*.log
